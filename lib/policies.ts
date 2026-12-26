@@ -27,6 +27,7 @@ export const policies: Record<string, { title: string; parts: [string, string][]
     ['Who handles it', 'Providers that run our website, database, email and payments, including Supabase and Vercel. Messages through Facebook are also covered by Meta’s policy. Some providers process data outside the UK under legal safeguards. We do not sell your data.'],
     ['How long we keep it', 'Until you no longer need our support, then we delete it, except records the law requires us to keep, such as tax records. Your website stays in our portfolio unless you tell us otherwise.'],
     ['Cookies', 'We only use a cookie needed for our own staff to log in. We do not use advertising or tracking cookies.'],
+    ['Analytics', 'We use Vercel Web Analytics, without cookies, to count visits and see which pages are used.'],
     ['Your rights', 'You can ask to see, correct, delete or restrict your data, or object to how we use it. Email us.'],
     ['Complaints', 'Email us about any data complaint. We will acknowledge it within 30 days and tell you the outcome. You can also complain to the Information Commissioner’s Office at ico.org.uk.'],
   ] },

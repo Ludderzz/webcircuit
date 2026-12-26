@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { Poppins, Unbounded } from 'next/font/google';
 import { FundBadge } from '@/components/Fund';
+import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import './polish.css';
 
@@ -46,6 +47,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           <Link href="/legal/refunds">Refunds</Link>
           <Link href="/legal/privacy">Privacy</Link>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
