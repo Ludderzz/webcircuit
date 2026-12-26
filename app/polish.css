@@ -24,3 +24,17 @@ body:has(.admin) .cta-bar { display:none; }
     @keyframes reveal { from { opacity:0; transform:translateY(30px); } }
   }
 }
+
+/* mobile: wrap the menu so nothing is cut off, and stop sideways overflow */
+nav { display:flex; flex-wrap:wrap; justify-content:center; gap:.25rem 1.1rem; max-width:100%; }
+nav a { white-space:nowrap; }
+@media (max-width:640px) {
+  header { padding:.6rem 4vw; }
+  nav { width:100%; font-size:.85rem; }
+  h1, h2 { overflow-wrap:anywhere; }
+}
+@media (max-width:640px) {
+  :root { --fade:4rem; }
+  nav { display:grid; grid-template-columns:repeat(3,auto); justify-content:space-evenly; justify-items:center; }
+  .page-contact .page > section.start, .page-contact section.start { margin:0 1rem 3rem; }
+}
