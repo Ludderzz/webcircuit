@@ -38,5 +38,5 @@ export default function Fund() {
 }
 
 export function FundBadge() {
-  return <Link href="/#community" className="badge">A share of our retainers will fund local back-to-work help</Link>;
+  return <Link href="/pay-it-forward" className="badge">A share of our retainers will fund local back-to-work help</Link>;
 }

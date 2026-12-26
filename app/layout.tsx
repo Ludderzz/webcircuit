@@ -36,7 +36,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(business) }} />
         <header>
           <Link href="/" className="brand"><img src="/logo.jpg" alt="" />web<b>Circuit</b>UK</Link>
-          <nav><Link href="/#work">Work</Link><Link href="/#pricing">Pricing</Link><Link href="/#faq">Questions</Link><Link href="/#start">Start</Link></nav>
+          <nav><Link href="/services">Services</Link><Link href="/showcase">Our work</Link><Link href="/pricing">Pricing</Link><Link href="/about">About</Link><Link href="/pay-it-forward">Pay it forward</Link><Link href="/contact">Contact</Link></nav>
         </header>
         <main id="content">{children}</main>
         <a className="cta-bar" href="https://www.facebook.com/webcircuituk/" target="_blank" rel="noopener noreferrer">Get your free demo</a>
